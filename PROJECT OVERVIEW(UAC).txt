@@ -1,0 +1,83 @@
+PROJECT OVERVIEW(UAC)
+It's a healthcare analysis and forecasting system developed to monitor the care load and intake trends of unaccompanied children(UAC).An unaccompanied child is a minor and with no parent or legal guardians, traveling or living without the care of an adult legally or customarily responsible for them in US.
+It helps the organizations understand the data related to:
+	Number of children entering the program
+	Care facility capacity
+	Intake trends
+	Resource utilization
+	Regional workload distribution
+traditional reporting methods are mostly spreadsheet or requires manual analysis.
+which creates several challenges:
+	difficult to monitor real-time care load
+	time consuming reporting
+	limited forecasting
+	poor visibility into future resource requirements
+	delay in decision making
+EXISITING SYSTEM
+data stored in excel or csv files, reports are generated manually, difficult to analyze data, no prediction done,
+PROPOSED SYSTEM
+its an interactive analytics dashboard with
+	data preprocessing
+	KPI Monitoring
+	Interactive visualization
+	ML Forecasting
+	automated analytics
+	
+The problems solved are:
+how many children are entering the system?
+is the current care capacity sufficient?
+Which periods have the highest intake?
+What will future care demand look like?
+How should resources be allocated?
+these kind of questions are answered by data-driven predictions,  Instead of relying on guesswork.
+
+DATASETS
+data attributes
+Date / Reporting Period
+Children Apprehended
+Children Referred
+Children in Care
+Shelter Capacity
+Care System Load
+Program Utilization Metrics
+Other operational indicators
+
+prediction dataset(uses linear regression)
+Time (Month/Year)
+Historical Care Load
+Intake Counts
+Previous Capacity Values
+Trend Indicators
+
+What exactly are we predicting is :
+1: Total System Load which tells, Total number of children under the care system in future days/weeks/months.
+2: Future HHS Care Load, The model predicts the future number of children expected to remain in HHS care facilities based on historical intake and discharge trends.
+
+We are predicting it because administrators need to know:
+Will shelters become overcrowded?
+Will more staff be needed?
+Will current capacity be enough?
+When might stress periods occur?
+The forecast helps them prepare resources in advance.
+algorithm we are using is Linear regression for forecasting future care load trends, because its simple, fast easy to interpret, works well for trends forecasting.
+
+FRAMEWORKS:
+Technology	Purpose
+Python		Core programming language
+Pandas		Data cleaning and analysis
+NumPy		Numerical operations
+Streamlit	Dashboard development
+Plotly		Interactive charts
+Scikit-Learn	Machine learning
+GitHub		Version control
+VS Code		Development environment
+
+PROJECT PIPELINE
+Step 1: Data Collection
+Step 2: Data Preprocessing
+Step 3: Exploratory Data Analysis(Understand trends and patterns.)
+Step 4: Feature Engineering(Prepare data for forecasting.)
+Step 5: Machine Learning Model
+Step 6: Forecasting
+Step 7: Visualization Dashboard
+Step 8: Decision Support.
